@@ -1,0 +1,5 @@
+KMeans_Cluster,Customer_Persona,station_count,total_chargers,avg_chargers,avg_station_age_yrs,total_est_daily_kwh,total_est_monthly_revenue,station_share_pct,revenue_share_pct
+2,High-Frequency Power Hubs,10,77,7.7,2.5,9240.0,4158000.0,30.3,38.69
+3,Public / Regional Hubs,10,47,4.7,3.6,5640.0,2538000.0,30.3,23.62
+0,Daily Commuter Hubs,6,44,7.333333333333333,2.6666666666666665,5280.0,2376000.0,18.18,22.11
+1,One-Time / Low-Volume Hubs,7,31,4.428571428571429,2.0,3720.0,1674000.0,21.21,15.58
